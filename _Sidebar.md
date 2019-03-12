@@ -3,3 +3,4 @@
 
 **Dev Log**  
 [Time Tracking](https://github.com/atomicxistence/MSSA_Exercise_4A/wiki/Tracking-Time-Spent)
+[Architecture Planning](https://github.com/atomicxistence/MSSA_Exercise_4A/wiki/Architecture-Planning)
