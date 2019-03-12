@@ -1,1 +1,2 @@
-Welcome to the MSSA_Exercise_4A wiki!
+Welcome to the **Space Trucker** wiki!  
+Please navigate using the sidebar links.
