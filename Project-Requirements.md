@@ -1,0 +1,32 @@
+## MSSA_Exercise_4A
+> Space Trader Game Prototype
+
+### Basic Requirements
+* Single Player
+* Console-based
+* Space travel to planets
+* Trade goods/services for money
+* Compelling story
+* Game End
+    * Zero balance
+    * Lifespan of 50 years
+* Planets
+    * Earth
+    * Alpha Centari
+    * +1 more planet outside the solar system
+* Individual planet economies
+* Star Trek "Warp Formula"  
+* Distance is measured in light years
+
+---
+### Stretch Goals
+* Save Game
+* Fuel
+* Game End
+    * Max balance achieved
+    * Death
+* Raiders / Raiding
+* Ship upgrades
+* Developer Options / Cheats
+* Dense, random planet map
+* Fluctuating economies
