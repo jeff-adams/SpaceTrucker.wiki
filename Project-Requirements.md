@@ -15,7 +15,7 @@
     * Alpha Centari
     * +1 more planet outside the solar system
 * Individual planet economies
-* Star Trek "Warp Formula"  
+* Star Trek "Warp Formula"  `v(W) = W(10/3) ) + (10 − W)(-11/3)`
 * Distance is measured in light years
 
 ---
