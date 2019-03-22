@@ -10,7 +10,7 @@
 |3/18| 6hrs | 4hrs |
 |3/19| 4hrs | 4hrs |
 |3/20| ?hrs | 5hrs |
-|3/21| ?hrs | 7hrs |
+|3/21| ?hrs | 6hrs |
 
 ### Actual Time
 |Date|Jeff|Sam|
@@ -24,4 +24,4 @@
 |3/18| 6hrs | 5hrs |
 |3/19| 4hrs | 4hrs |
 |3/20| ?hrs | 7hrs |
-|3/21| ?hrs | 9hrs |
+|3/21| ?hrs | 8hrs |
